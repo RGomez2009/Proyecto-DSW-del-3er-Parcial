@@ -11,7 +11,7 @@ function Header() {
                 <Link to="/" className="linkHome">Home</Link>
                 <Link to="/about">About</Link>
                 <Link to="/login">Log In</Link>
-                <Link to="/registro" className="btnRegister">Register</Link>
+                <Link to="/register" className="btnRegister">Register</Link>
             </nav>
 
         </header>

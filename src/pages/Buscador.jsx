@@ -13,6 +13,8 @@ function Buscador() {
       <input
         type="text"
         placeholder="Escribe el nombre del tema..."
+        value={busqueda}
+        onChange={(e) => setBusqueda(e.target.value)}
       />
 
       <button>Buscar</button>
