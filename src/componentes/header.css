@@ -1,0 +1,111 @@
+/* Encabezado */
+.header {
+    width: 100%;
+    padding: 20px 4.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+    color: #9660ff;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Menú */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 1;
+    margin-left: 80px;
+}
+
+/* Enlaces */
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Home */
+.menu .linkHome {
+    color: #9660ff;
+}
+
+/* Efecto hover */
+.menu a:hover {
+    color: #c58aff;
+}
+
+/* Botón Register */
+.menu .btnRegister {
+    background: linear-gradient(90deg, #7855ff, #e58bea);
+    color: white;
+    padding: 12px 38px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.menu .btnRegister:hover {
+    transform: scale(1.05);
+    color: white;
+    box-shadow: 0 0 15px rgba(169, 100, 255, 0.4);
+}
+
+/* Diseño responsivo */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        margin-left: 0;
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .menu .btnRegister {
+        padding: 10px 20px;
+    }
+}
+
+
+.header {
+    width: 100%;
+    padding: 20px 4.5%;
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    justify-content: space-between;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+.logo {
+    color: #9660ff;
+    font-size: 23px;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 1;
+    margin-left: 80px;
+}
