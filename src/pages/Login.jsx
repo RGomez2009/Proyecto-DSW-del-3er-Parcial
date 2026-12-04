@@ -1,61 +1,32 @@
 
-import React, { useState } from "react";
+import { useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
+import "./Auth.css";
 
 function Login() {
   const [correo, setCorreo] = useState("");
   const [password, setPassword] = useState("");
   const [mensaje, setMensaje] = useState("");
 
-  const iniciarSesion = async (e) => {
+  const navigate = useNavigate();
+
+  const iniciarSesion = (e) => {
     e.preventDefault();
 
-    try {
-      const respuesta = await fetch("http://localhost:3000/login", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          correo,
-          password,
-        }),
-      });
-
-      const datos = await respuesta.json();
-
-      if (respuesta.ok) {
-        localStorage.setItem("token", datos.token);
-        window.location.href = "/inicio";
-      } else {
-        setMensaje(datos.mensaje || "Correo o contraseña incorrectos");
-      }
-
-    } catch (error) {
-      setMensaje("No se pudo conectar con el servidor");
-    }
+    setMensaje("Has iniciado sesión exitosamente");
   };
 
   return (
-    <div className="pagina">
-
-      {/* ÚNICA BARRA DE NAVEGACIÓN */}
-      <nav className="navbar">
-
-        <div className="nav-buttons">
-          <button onClick={() => window.location.href = "/register"}>
-            Register Instead
-          </button>
-        </div>
-      </nav>
-
-      <header className="header-login">
+    <main className="auth-page">
+      <section className="auth-card auth-card--login">
         <h1>Login</h1>
-      </header>
+        <p className="auth-subtitle">Ingresa tus datos</p>
 
-      <main className="login-container">
-        <h2>Ingresa tus datos</h2>
+        <Link className="auth-switch auth-switch--top" to="/register">
+          Register instead
+        </Link>
 
-        <form onSubmit={iniciarSesion}>
+        <form className="auth-form" onSubmit={iniciarSesion}>
           <input
             type="email"
             placeholder="Correo electrónico..."
@@ -72,15 +43,18 @@ function Login() {
             required
           />
 
-          <button type="submit">
+          <button type="submit" className="auth-submit" onClick={()=> navigate("/")}>
             Ingresar
           </button>
 
-          {mensaje && <p className="mensaje">{mensaje}</p>}
+          {mensaje && (
+            <p className="mensaje" role="status">
+              {mensaje}
+            </p>
+          )}
         </form>
-      </main>
-
-    </div>
+      </section>
+    </main>
   );
 }
 

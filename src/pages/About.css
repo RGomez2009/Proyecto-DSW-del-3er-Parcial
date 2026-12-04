@@ -1,0 +1,86 @@
+.about-page {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  place-items: center;
+  padding: 48px 20px;
+  color: #fff;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.about-card {
+  width: min(820px, 100%);
+  padding: 56px 52px;
+  border: 1px solid rgba(201, 168, 255, 0.18);
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(48, 42, 105, 0.76), rgba(22, 18, 59, 0.82));
+  box-shadow: 0 24px 70px rgba(9, 6, 34, 0.32);
+}
+
+.about-eyebrow {
+  margin: 0 0 14px;
+  color: #c9a8ff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.about-card h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+.about-description {
+  margin: 24px 0 36px;
+  color: #e4e0f6;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.about-team {
+  padding-top: 28px;
+  border-top: 1px solid rgba(201, 168, 255, 0.2);
+}
+
+.about-team h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.about-team p {
+  margin: 0 0 18px;
+  color: #e4e0f6;
+}
+
+.about-team ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.about-team li {
+  padding: 10px 16px;
+  border: 1px solid rgba(201, 168, 255, 0.24);
+  border-radius: 999px;
+  background: rgba(145, 105, 230, 0.14);
+  color: #fff;
+}
+
+@media (max-width: 540px) {
+  .about-page {
+    min-height: calc(100vh - 125px);
+    padding: 32px 16px;
+  }
+
+  .about-card {
+    padding: 38px 22px;
+    border-radius: 20px;
+  }
+
+  .about-description {
+    font-size: 1rem;
+  }
+}

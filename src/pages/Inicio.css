@@ -1,0 +1,95 @@
+/* Asegura que toda la pantalla tenga el degradado de negro a morado */
+body, html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #000000 35%, #2b275c 75%, #4a459c 100%);
+  color: #ffffff;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Contenedor principal centrado */
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: calc(100vh - 80px); /* Resta la altura aproximada del Header */
+  padding: 20px;
+}
+
+/* Texto: "Matemáticas para todos" */
+.hero-subtitle {
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin-bottom: 35px;
+  color: #f0f0f0;
+}
+
+/* Contenedor del título principal */
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 0 45px 0;
+  line-height: 1.05;
+}
+
+/* Texto: "CEDIfunde" */
+.title-small {
+  font-size: 3.2rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* Texto: "Conocimiento" */
+.title-large {
+  font-size: 6.5rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+/* Contenedor de los botones apilados */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Estilo de los botones redondeados con degradado */
+.btn-gradient {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #685ce6 0%, #c88ce0 100%);
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 36px;
+  min-width: 280px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(155, 114, 235, 0.4);
+}
+
+/* Ajuste para pantallas más pequeñas (celulares) */
+@media (max-width: 768px) {
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+  .title-small {
+    font-size: 2.2rem;
+  }
+  .title-large {
+    font-size: 3.8rem;
+  }
+}

@@ -9,6 +9,8 @@ function Header() {
 
             <nav className="menu">
                 <Link to="/" className="linkHome">Home</Link>
+                <Link to="/buscador">Buscar</Link>
+                <Link to="/tu-cuenta">Tu Cuenta</Link>
                 <Link to="/about">About</Link>
                 <Link to="/login">Log In</Link>
                 <Link to="/register" className="btnRegister">Register</Link>
